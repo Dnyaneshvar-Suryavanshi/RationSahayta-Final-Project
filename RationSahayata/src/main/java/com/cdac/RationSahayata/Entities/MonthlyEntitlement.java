@@ -1,10 +1,6 @@
 package com.cdac.RationSahayata.Entities;
 
-import java.math.BigDecimal;
-import java.time.LocalDateTime;
-
 import com.cdac.RationSahayata.Enums.GrainType;
-import com.cdac.RationSahayata.Enums.ShopStatus;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

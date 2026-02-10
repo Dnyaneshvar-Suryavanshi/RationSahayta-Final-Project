@@ -2,7 +2,6 @@ package com.cdac.RationSahayata.serviceImpl;
 
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
-import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -35,8 +34,6 @@ import com.cdac.RationSahayata.repository.StockAllocationRepository;
 import com.cdac.RationSahayata.repository.UserRepository;
 import com.cdac.RationSahayata.service.EmailService;
 import com.cdac.RationSahayata.service.ShopkeeperService;
-
-import org.springframework.beans.factory.annotation.Autowired;
 
 import jakarta.transaction.Transactional;
 
@@ -94,7 +91,7 @@ public class ShopkeeperServiceImpl implements ShopkeeperService {
 	@Transactional
 	public Map<String, Object> addCitizen(Integer shopkeeperId, AddCitizenDto dto) {
 
-		// 1Getshopkeeper
+		// Get shopkeeper
 		RationShop shop = rationShopRepository.findByShopkeeperId(shopkeeperId)
 				.orElseThrow(() -> new ResourceNotFoundException("You don't have a shop. Contact admin."));
 
@@ -107,12 +104,12 @@ public class ShopkeeperServiceImpl implements ShopkeeperService {
 			throw new ResourceNotFoundException("Citizen not found or not active");
 		}
 
-		// Check if citizen already has ration card
+		// Check if citizen already has ration card and he exxist in system
 		if (rationCardRepository.existsByCitizen(citizen)) {
 			throw new ResourceNotFoundException("This citizen already has a ration card");
 		}
 
-		// 5 Check duplicate card number
+		// 5 Check card number is duplicate or not
 		if (rationCardRepository.existsById(dto.getCardNumber())) {
 			throw new ResourceNotFoundException("This card number already exists");
 		}

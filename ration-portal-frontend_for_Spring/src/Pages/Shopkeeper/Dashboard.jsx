@@ -137,47 +137,6 @@ const ShopkeeperDashboard = () => {
                         </div>
                     )}
                 </div>
-
-                {/* Operations Control */}
-                {/* <div className="bg-[#1A1A2E] text-white rounded-2xl shadow-xl p-8 flex flex-col justify-between border-t-8 border-[#FF6B35]">
-                    <div>
-                        <h4 className="text-lg font-bold text-[#FF6B35] mb-6 uppercase tracking-tight">Operations Panel</h4>
-                        <div className="space-y-3">
-                            {pendingAllocations > 0 && (
-                                <ActionLink
-                                    href="/shopkeeper/stock-management"
-                                    label={`Confirm Receipts (${pendingAllocations})`}
-                                    bg="bg-[#FF6B35] hover:bg-[#E55A25]"
-                                    icon="📥"
-                                />
-                            )}
-                            <ActionLink
-                                href="/shopkeeper/distribute-ration"
-                                label="Initiate Distribution"
-                                bg="bg-[#003D82] hover:bg-[#002A5C]"
-                                icon="🏪"
-                            />
-                            <ActionLink
-                                href="/shopkeeper/manage-citizens"
-                                label="View Families"
-                                bg="bg-white/10 hover:bg-white/20"
-                                icon="📋"
-                            />
-                            <ActionLink
-                                href="/shopkeeper/distribution-history"
-                                label="Sales History"
-                                bg="bg-white/10 hover:bg-white/20"
-                                icon="🕒"
-                            />
-                        </div>
-                    </div>
-                    <div className="mt-8 pt-6 border-t border-white/10">
-                        <p className="text-[9px] text-gray-400 uppercase font-bold tracking-[0.15em] leading-relaxed">
-                            Access restricted to authorized FPS personnel only.
-                            All transactions are logged for administrative audit.
-                        </p>
-                    </div>
-                </div> */}
             </div>
         </div>
     );

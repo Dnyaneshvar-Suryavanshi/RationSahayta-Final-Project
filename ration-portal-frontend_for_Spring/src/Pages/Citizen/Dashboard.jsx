@@ -2,7 +2,7 @@ import { citizenAPI, adminAPI, shopkeeperAPI } from '../../api';
 import { toast } from 'react-toastify';
 import { getUserEmail } from '../../utils/authUtils';
 import FeedbackModal from '../../Components/FeedbackModal';
-
+import { useState, useEffect } from 'react';
 
 const CitizenDashboard = () => {
     const [rationCard, setRationCard] = useState(null);

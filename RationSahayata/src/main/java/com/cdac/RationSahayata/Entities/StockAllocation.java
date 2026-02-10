@@ -1,6 +1,5 @@
 package com.cdac.RationSahayata.Entities;
 
-import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import com.cdac.RationSahayata.Enums.AllocationStatus;
@@ -17,7 +16,6 @@ import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.RequiredArgsConstructor;

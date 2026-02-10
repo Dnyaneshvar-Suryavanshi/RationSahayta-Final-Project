@@ -10,5 +10,4 @@ public class RationSahayataApplication {
 		SpringApplication.run(RationSahayataApplication.class, args);
 		System.out.println("Hello User");
 	}
-
 }

@@ -27,8 +27,8 @@ public class AuthController {
 	
 	//Login api
 	 @PostMapping("/login")
-	    public ResponseEntity<com.cdac.RationSahayata.dto.LoginResponceDto> login(@Valid @RequestBody LoginDto loginDto) {
-	        com.cdac.RationSahayata.dto.LoginResponceDto response = authService.login(loginDto);
+	    public ResponseEntity<LoginResponceDto> login(@Valid @RequestBody LoginDto loginDto) {
+	        LoginResponceDto response = authService.login(loginDto);
 	        return new ResponseEntity<>(response, HttpStatus.OK);
 	    }
 

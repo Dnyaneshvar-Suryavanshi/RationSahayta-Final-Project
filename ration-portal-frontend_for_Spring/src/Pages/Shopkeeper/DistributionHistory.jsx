@@ -3,7 +3,7 @@ import { toast } from 'react-toastify';
 import DataTable from '../../components/DataTable';
 import { getUserId } from '../../utils/authUtils';
 import { useEffect, useState } from 'react';
-import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recharts';
+import { PieChart, Pie, Tooltip, Legend, ResponsiveContainer, Cell } from 'recharts';
 
 const DistributionHistory = () => {
     const [distributions, setDistributions] = useState([]);

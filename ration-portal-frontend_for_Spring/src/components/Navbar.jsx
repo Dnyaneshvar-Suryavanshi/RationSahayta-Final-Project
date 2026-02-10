@@ -39,7 +39,7 @@ export const Navbar = () => {
             {/* Important Notice Banner */}
             <div className="bg-[#FF6B35] text-white py-2 text-sm font-medium border-b border-[#DAA520]">
                 <marquee>
-                    🔔 Important Notice: All users must register on Ration Portal before 03/01/2026. | Ministry of Food & Public Distribution
+                    🔔 Important Notice: All users must register on Ration Portal before 04/03/2026. | Ministry of Food & Public Distribution
                 </marquee>
             </div>
         </>
